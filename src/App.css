@@ -1,0 +1,24 @@
+.app-name {
+  color: red;
+  text-align: center;
+}
+
+#food-input {
+  width: 300px;
+  height: 30px;
+  font-size: 16px;
+  padding: 5px;
+}
+.input-area {
+  text-align: center;
+  margin: 20px;
+}
+.kg-ul {
+  width: 300px;
+}
+.kg-li {
+  text-align: left;
+}
+.kg-button {
+  float: right;
+}
